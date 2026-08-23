@@ -2,7 +2,15 @@
 
 **A personal AI assistant fine-tuned from DeepSeek-R1-Distill-Qwen-7B** — built by Anuj Mhatre.
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-FF3EA5?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.x-FF3EA5?logo=pytorch&logoColor=white)
+![Colab](https://img.shields.io/badge/Train_on-Colab%20T4-FFE900?logo=googlecolab&logoColor=black)
+![Dataset](https://img.shields.io/badge/Dataset-185%20examples-00FF41)
+![Base](https://img.shields.io/badge/Base-DeepSeek--R1--Distill--Qwen--7B-0D0D0D)
+
 Math, coding, English, and Marathi. Trained on a free Colab T4 GPU with LoRA.
+
+> **Pipeline:** custom JSONL dataset → `make_dataset_r1.py` → Unsloth + QLoRA fine-tune (Colab T4, ~20 min) → GGUF export → LM Studio / Ollama
 
 ## What is this?
 
@@ -26,6 +34,20 @@ answers in Marathi when you ask in Marathi.
 | `DracoR1_Train_Colab.ipynb` | The full training notebook (works on web Colab, T4 GPU) |
 | `draco_r1_dataset.jsonl` | The training dataset (185 examples) |
 | `make_dataset_r1.py` | Python script to regenerate/extend the dataset |
+
+## Results
+
+Honest eval, no cherry-picking: the same 15 prompts (5 math · 5 coding · 5 Marathi) run against both the **base model** and **DracoR1**, side by side.
+
+| Category | Base model | DracoR1 | What changed |
+|---|---|---|---|
+| Math (step-by-step) | — | — | _fill after running evals_ |
+| Python coding | — | — | _fill after running evals_ |
+| Marathi responses | — | — | _fill after running evals_ |
+
+**How to reproduce:** load base + fine-tuned GGUF side by side in LM Studio, send the same prompt to each, paste the best/worst pair into a PR. Full protocol in `evals/` _(coming with the first eval run)_.
+
+<!-- Sample conversation block: paste one real base-vs-draco comparison here after the first eval run -->
 
 ## Train it yourself
 
