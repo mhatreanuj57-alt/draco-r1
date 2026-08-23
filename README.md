@@ -45,7 +45,18 @@ Honest eval, no cherry-picking: the same 15 prompts (5 math · 5 coding · 5 Mar
 | Python coding | — | — | _fill after running evals_ |
 | Marathi responses | — | — | _fill after running evals_ |
 
-**How to reproduce:** load base + fine-tuned GGUF side by side in LM Studio, send the same prompt to each, paste the best/worst pair into a PR. Full protocol in `evals/` _(coming with the first eval run)_.
+**How to reproduce:** load base + fine-tuned GGUF side by side in LM Studio (local server, port 1234), then:
+
+```bash
+# with the BASE model loaded
+python evals/run_eval.py --model base
+
+# swap in DracoR1, then
+python evals/run_eval.py --model draco-r1
+
+# generate the side-by-side comparison markdown
+python evals/run_eval.py --compare results/base.json results/draco-r1.json
+```
 
 <!-- Sample conversation block: paste one real base-vs-draco comparison here after the first eval run -->
 
