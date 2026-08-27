@@ -7,6 +7,8 @@
 ![Colab](https://img.shields.io/badge/Train_on-Colab%20T4-FFE900?logo=googlecolab&logoColor=black)
 ![Dataset](https://img.shields.io/badge/Dataset-185%20examples-00FF41)
 ![Base](https://img.shields.io/badge/Base-DeepSeek--R1--Distill--Qwen--7B-0D0D0D)
+[![Stars](https://img.shields.io/github/stars/a18-n03/draco-r1?style=flat&color=FFD700)](https://github.com/a18-n03/draco-r1/stargazers)
+[![Forks](https://img.shields.io/github/forks/a18-n03/draco-r1?style=flat&color=00B4D8)](https://github.com/a18-n03/draco-r1/network/members)
 
 Math, coding, English, and Marathi. Trained on a free Colab T4 GPU with LoRA.
 
