@@ -9,6 +9,7 @@
 ![Base](https://img.shields.io/badge/Base-DeepSeek--R1--Distill--Qwen--7B-0D0D0D)
 [![Stars](https://img.shields.io/github/stars/a18-n03/draco-r1?style=flat&color=FFD700)](https://github.com/a18-n03/draco-r1/stargazers)
 [![Forks](https://img.shields.io/github/forks/a18-n03/draco-r1?style=flat&color=00B4D8)](https://github.com/a18-n03/draco-r1/network/members)
+[![Issues](https://img.shields.io/github/issues/a18-n03/draco-r1?style=flat&color=FF6F5E)](https://github.com/a18-n03/draco-r1/issues)
 
 Math, coding, English, and Marathi. Trained on a free Colab T4 GPU with LoRA.
 
