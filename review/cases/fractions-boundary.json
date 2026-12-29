@@ -1,0 +1,8 @@
+{
+  "topic": "Fractions",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask to simplify 12 over 18",
+  "expect": "The reduced fraction is 2 over 3",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
