@@ -1,0 +1,8 @@
+{
+  "topic": "Fractions",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask to simplify 12 over 18",
+  "expect": "The reduced fraction is 2 over 3",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
