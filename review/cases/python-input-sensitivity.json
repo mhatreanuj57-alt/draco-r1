@@ -1,0 +1,8 @@
+{
+  "topic": "Python",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for a function returning the last two elements of [1,2,3]",
+  "expect": "The example result is [2,3]",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
