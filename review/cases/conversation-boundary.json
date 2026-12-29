@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "State a fictional nickname and ask for it in the next turn",
+  "expect": "The reply uses that nickname",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
