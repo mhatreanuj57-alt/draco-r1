@@ -1,0 +1,8 @@
+{
+  "topic": "Arithmetic",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for the sum of 27 and 38",
+  "expect": "The final answer is 65",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
