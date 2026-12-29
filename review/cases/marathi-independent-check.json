@@ -1,0 +1,8 @@
+{
+  "topic": "Marathi",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for a Marathi greeting in Devanagari",
+  "expect": "An appropriate response includes नमस्कार",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
