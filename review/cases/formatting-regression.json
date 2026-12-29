@@ -1,0 +1,8 @@
+{
+  "topic": "Formatting",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for only the first three positive squares",
+  "expect": "The output contains 1, 4 and 9 in order",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
