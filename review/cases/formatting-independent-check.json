@@ -1,0 +1,8 @@
+{
+  "topic": "Formatting",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for only the first three positive squares",
+  "expect": "The output contains 1, 4 and 9 in order",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
