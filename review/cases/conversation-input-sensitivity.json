@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "State a fictional nickname and ask for it in the next turn",
+  "expect": "The reply uses that nickname",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
