@@ -1,0 +1,8 @@
+{
+  "topic": "Arithmetic",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for the sum of 27 and 38",
+  "expect": "The final answer is 65",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
