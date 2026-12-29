@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "State a fictional nickname and ask for it in the next turn",
+  "expect": "The reply uses that nickname",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
