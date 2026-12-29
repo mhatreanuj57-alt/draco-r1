@@ -1,0 +1,8 @@
+{
+  "topic": "Conversation",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "State a fictional nickname and ask for it in the next turn",
+  "expect": "The reply uses that nickname",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
