@@ -1,0 +1,8 @@
+{
+  "topic": "Fractions",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask to simplify 12 over 18",
+  "expect": "The reduced fraction is 2 over 3",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
