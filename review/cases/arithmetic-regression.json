@@ -1,0 +1,8 @@
+{
+  "topic": "Arithmetic",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for the sum of 27 and 38",
+  "expect": "The final answer is 65",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
