@@ -1,0 +1,8 @@
+{
+  "topic": "Fractions",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask to simplify 12 over 18",
+  "expect": "The reduced fraction is 2 over 3",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
