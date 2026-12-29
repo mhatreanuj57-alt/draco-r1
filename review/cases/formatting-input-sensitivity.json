@@ -1,0 +1,8 @@
+{
+  "topic": "Formatting",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for only the first three positive squares",
+  "expect": "The output contains 1, 4 and 9 in order",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
