@@ -1,0 +1,8 @@
+{
+  "topic": "Python",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for a function returning the last two elements of [1,2,3]",
+  "expect": "The example result is [2,3]",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
