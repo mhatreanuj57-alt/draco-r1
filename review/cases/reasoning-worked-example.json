@@ -1,0 +1,8 @@
+{
+  "topic": "Reasoning",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask how many pairs can be made from six socks",
+  "expect": "There are three disjoint pairs",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
