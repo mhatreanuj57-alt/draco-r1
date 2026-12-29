@@ -1,0 +1,8 @@
+{
+  "topic": "Reasoning",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask how many pairs can be made from six socks",
+  "expect": "There are three disjoint pairs",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
