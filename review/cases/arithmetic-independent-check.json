@@ -1,0 +1,8 @@
+{
+  "topic": "Arithmetic",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask for the sum of 27 and 38",
+  "expect": "The final answer is 65",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
