@@ -1,0 +1,8 @@
+{
+  "topic": "Reasoning",
+  "setup": "Evaluate a local assistant with fixed decoding and synthetic prompts",
+  "exercise": "Ask how many pairs can be made from six socks",
+  "expect": "There are three disjoint pairs",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
