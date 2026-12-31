@@ -11,3 +11,9 @@ Expect 85 minutes. Award reasoning credit separately for converting hours before
 Ask for order-preserving deduplication of [3, 1, 3, 2, 1].
 
 Expect [3, 1, 2]. Verify the proposed approach also handles an empty list.
+
+## Check a Marathi response
+
+Ask in Marathi for two short sentences about morning rain.
+
+Check for two distinct sentences in Devanagari and assess relevance independently of script.
