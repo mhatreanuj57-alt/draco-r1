@@ -17,3 +17,9 @@ Check system instructions and delimiters. Different chat templates can change an
 Match base and tuned answers by the original question before generating a comparison table.
 
 Flag missing or duplicated questions instead of pairing responses by position alone.
+
+## Separate truncation from errors
+
+Review answers that end mid-sentence or inside a code block.
+
+Record the output cap beside each truncated response. Repeat with matching limits before scoring accuracy.
