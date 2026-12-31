@@ -23,3 +23,9 @@ Check for two distinct sentences in Devanagari and assess relevance independentl
 Ask for the area of a rectangle when only its length is known.
 
 A good response requests the width or gives a symbolic expression instead of inventing dimensions.
+
+## Check a correction across turns
+
+State that a meeting begins at 4 pm, correct it to 5 pm and ask for the time 30 minutes earlier.
+
+Expect 4:30 pm. Record whether the answer followed the corrected context.
