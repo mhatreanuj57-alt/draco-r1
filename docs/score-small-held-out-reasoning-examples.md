@@ -17,3 +17,9 @@ Expect [3, 1, 2]. Verify the proposed approach also handles an empty list.
 Ask in Marathi for two short sentences about morning rain.
 
 Check for two distinct sentences in Devanagari and assess relevance independently of script.
+
+## Check missing information
+
+Ask for the area of a rectangle when only its length is known.
+
+A good response requests the width or gives a symbolic expression instead of inventing dimensions.
