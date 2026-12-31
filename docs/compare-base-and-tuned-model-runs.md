@@ -23,3 +23,9 @@ Flag missing or duplicated questions instead of pairing responses by position al
 Review answers that end mid-sentence or inside a code block.
 
 Record the output cap beside each truncated response. Repeat with matching limits before scoring accuracy.
+
+## Inspect training overlap
+
+Search the local training JSONL for distinctive phrases from the evaluation questions.
+
+Mark near duplicates separately so memorized examples cannot dominate the held-out score.
